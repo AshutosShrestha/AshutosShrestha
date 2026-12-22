@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **AshutosShrestha/AshutosShrestha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# Hey there, I'm Ashutos "Ashu" Shrestha! 👋
+
+I'm a Computer Science graduate from the College of Southern Nevada, preparing to pursue my bachelor's degree in Computer Science at the University of Nevada, Las Vegas (UNLV).
+
+I'm a curious builder, problem solver, and lifelong learner who enjoys exploring software, hardware, and technology.
+
+My primary interests are software engineering, cybersecurity, and building practical solutions to real-world problems.
